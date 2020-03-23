@@ -1,6 +1,7 @@
 - [Estimation of the Time-Varying Reproduction Number of COVID-19 Outbreak in China
 ](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3539694) -- statistical estimates of R_0 in presence of mitigation *Feb. 19*
 - [Characteristics of coronavirus epidemic in mainland China estimated with the use of official data available after February 12, 2020](https://www.researchgate.net/profile/Igor_Nesteruk/publication/339711778_Characteristics_of_coronavirus_epidemic_in_mainland_China_estimated_with_the_use_of_official_data_available_after_February_12_2020/links/5e609ea8299bf1bdb8543cc7/Characteristics-of-coronavirus-epidemic-in-mainland-China-estimated-with-the-use-of-official-data-available-after-February-12-2020.pdf)
+- [Epidemiological Benchmarks of the COVID-19 Outbreak Control in China after Wuhan’s Lockdown: A Modelling Study with An Empirical Approach](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3544127) *Feb. 28*  Estimates reproduction number after mitigation for various cities in China
 - [Estimation of the final size of the COVID-19 epidemic](https://www.medrxiv.org/content/10.1101/2020.02.16.20023606v5) Simplistic fitting to numbers from China *Feb. 28*
 - [Analysis and forecast of COVID-19 spreading in China, Italy and France
 ](https://arxiv.org/abs/2003.06031) -- Incorrect predictions due to incorrect (fitted) population size
