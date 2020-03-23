@@ -1,0 +1,5 @@
+- Optimal control problem for mitigation
+    - What is the cost function?
+- Mitigation with multiple populations of varying vulnerability (see https://www.nytimes.com/2020/03/20/opinion/coronavirus-pandemic-social-distancing.html)
+- Modeling in the face of bias of confirmed numbers
+- Mathematical detection of intentional report biasing
