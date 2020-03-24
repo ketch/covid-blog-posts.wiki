@@ -1,3 +1,5 @@
+# On the current outbreak
+
 - [Estimation of the Time-Varying Reproduction Number of COVID-19 Outbreak in China
 ](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3539694) -- statistical estimates of R_0 in presence of mitigation *Feb. 19*
 - [Characteristics of coronavirus epidemic in mainland China estimated with the use of official data available after February 12, 2020](https://www.researchgate.net/profile/Igor_Nesteruk/publication/339711778_Characteristics_of_coronavirus_epidemic_in_mainland_China_estimated_with_the_use_of_official_data_available_after_February_12_2020/links/5e609ea8299bf1bdb8543cc7/Characteristics-of-coronavirus-epidemic-in-mainland-China-estimated-with-the-use-of-official-data-available-after-February-12-2020.pdf)
@@ -17,3 +19,8 @@
 - [Analysis of COVID-19 infection spread in Japan based on stochastic transition model](https://www.jstage.jst.go.jp/article/bst/advpub/0/advpub_2020.01482/_article/-char/ja/)
 - [Effective containment explains sub-exponential growth in confirmed cases of recent COVID-19 outbreak in Mainland China](https://arxiv.org/abs/2002.07572)
 - [Speed and strength of an epidemic intervention](https://www.biorxiv.org/content/10.1101/2020.03.02.974048v1.abstract) -- two ways of looking at beta, gamma
+
+# Optimal control for SIR models
+
+- [Stability analysis and optimal control of an SIR epidemic model with vaccination](https://www.sciencedirect.com/science/article/pii/S0303264711000396#bib0150) -- how to administer a vaccine.  Answer is pretty obvious: as much as you can, as fast as you can.  A little less if there are bad side effects.
+- [Optimal and sub-optimal control in Dengue epidemics](https://onlinelibrary.wiley.com/doi/pdf/10.1002/oca.683) -- More complicated model because of transmission by mosquitoes.  Includes a limit on how much mitigation can be done, and a dependent variable for "desire to combat the disease".
