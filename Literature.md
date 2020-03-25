@@ -25,3 +25,8 @@
 - [Stability analysis and optimal control of an SIR epidemic model with vaccination](https://www.sciencedirect.com/science/article/pii/S0303264711000396#bib0150) -- how to administer a vaccine.  Answer is pretty obvious: as much as you can, as fast as you can.  A little less if there are bad side effects.
 - [Optimal and sub-optimal control in Dengue epidemics](https://onlinelibrary.wiley.com/doi/pdf/10.1002/oca.683) -- More complicated model because of transmission by mosquitoes.  Includes a limit on how much mitigation can be done, and a dependent variable for "desire to combat the disease".
 - [Optimal and sub-optimal quarantine and isolation control in SARS epidemics](https://www.sciencedirect.com/science/article/pii/S0895717707001628) -- introduces a cost for quarantining and isolating suspected and infected cases.  Doesn't deal with general social distancing.
+- [Optimal control in epidemiology
+](https://link.springer.com/article/10.1007/s10479-015-1834-4) -- reviews last reference above, and some other less-relevant ones.
+- [Optimal isolation control strategies and cost-effectiveness analysis of a two-strain avian influenza model](https://www.sciencedirect.com/science/article/pii/S0303264713001512) -- a bit more exotic
+- [Optimal control for SIRC epidemic outbreak](https://www.sciencedirect.com/science/article/pii/S0169260713000096) -- another model, with quarantining and isolation controls
+- [Dynamics of a model with quarantine-adjusted incidence and quarantine of susceptible individuals](https://www.sciencedirect.com/science/article/pii/S0022247X12008165) -- need to look at this one more carefully
