@@ -16,6 +16,7 @@
 - [Predicting COVID-19 distribution in Mexico through a discrete and time-dependent Markov chain and an SIR-like model](https://arxiv.org/abs/2003.06758) *March 15*
 - [Imperial college report](https://www.imperial.ac.uk/media/imperial-college/medicine/sph/ide/gida-fellowships/Imperial-College-COVID19-NPI-modelling-16-03-2020.pdf)
 - [Analysis of the Spread of COVID-19 and Effectiveness of Containment Strategies: Case study of Germany](https://pure.mpg.de/pubman/faces/ViewItemOverviewPage.jsp?itemId=item_3214740) Slides *March 17*
+- [Estimating clinical severity of COVID-19 from the transmission dynamics in Wuhan, China](https://www.nature.com/articles/s41591-020-0822-7) -- estimates of several important parameters based on Wuhan data
 - [Analysis of COVID-19 infection spread in Japan based on stochastic transition model](https://www.jstage.jst.go.jp/article/bst/advpub/0/advpub_2020.01482/_article/-char/ja/)
 - [Effective containment explains sub-exponential growth in confirmed cases of recent COVID-19 outbreak in Mainland China](https://arxiv.org/abs/2002.07572)
 - [Speed and strength of an epidemic intervention](https://www.biorxiv.org/content/10.1101/2020.03.02.974048v1.abstract) -- two ways of looking at beta, gamma
