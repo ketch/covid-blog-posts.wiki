@@ -7,6 +7,7 @@
 
 - https://www.nature.com/articles/s41591-020-0822-7: 5.2 days
 - https://ourworldindata.org/coronavirus#growth-country-by-country-view: 2-6 days (for deaths; varies by region)
+- https://www.ft.com/coronavirus-latest: 2-6 days (for deaths; varies by region)
 
 # Fraction of infections that are symptomatic
 
