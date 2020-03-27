@@ -14,7 +14,8 @@
 - https://www.nature.com/articles/s41591-020-0822-7: 50% (just a guess)
 
 # Symptomatic case fatality rate
-https://www.nature.com/articles/s41591-020-0822-7: 1.4%
+- https://www.nature.com/articles/s41591-020-0822-7: 1.4%
+- https://wwwnc.cdc.gov/eid/article/26/6/20-0320_article: 0.25 - 3.0%
 
 # Infection fatality rate
 (note that this refers to a percentage of ALL infections, not just symptomatic or confirmed)
@@ -23,3 +24,6 @@ https://www.nature.com/articles/s41591-020-0822-7: 1.4%
 # Mean time to death
 - Can be computed from last column of Table 7 of supplementary material of https://www.nature.com/articles/s41591-020-0822-7
 - https://www.worldometers.info/coronavirus/coronavirus-death-rate/#days: gives 8 days or 14 days; says it is shorter for older patients
+- https://wwwnc.cdc.gov/eid/article/26/6/20-0320_article 13 days from pneumonia onset to death
+- Coronavirus Disease 2019 (COVID-19).
+https://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-covid-19-final-report.pdf 2-8 weeks
