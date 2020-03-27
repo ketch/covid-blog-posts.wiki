@@ -22,3 +22,4 @@ https://www.nature.com/articles/s41591-020-0822-7: 1.4%
 
 # Mean time to death
 - Can be computed from last column of Table 7 of supplementary material of https://www.nature.com/articles/s41591-020-0822-7
+- https://www.worldometers.info/coronavirus/coronavirus-death-rate/#days: gives 8 days or 14 days; says it is shorter for older patients
