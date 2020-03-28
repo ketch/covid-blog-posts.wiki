@@ -29,4 +29,8 @@
 https://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-covid-19-final-report.pdf 2-8 weeks
 
 # Hospitalizations
-- http://www.healthdata.org/sites/default/files/files/research_articles/2020/COVID-forecasting-03252020_4.pdf -- gives hospitalizations per death by age group, as well as fraction of hospitalizations that are ICU or invasive ventilation
+- http://www.healthdata.org/sites/default/files/files/research_articles/2020/COVID-forecasting-03252020_4.pdf 
+  - gives hospitalizations per death by age group, as well as fraction of hospitalizations that are ICU or invasive ventilation
+  - Approximately 10 hospital admissions per death
+  - 10-15% of hospitalizations become ICU admissions
+  - Cites 54% of ICU admissions needing ventilation
