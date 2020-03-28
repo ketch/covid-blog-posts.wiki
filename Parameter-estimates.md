@@ -27,3 +27,6 @@
 - https://wwwnc.cdc.gov/eid/article/26/6/20-0320_article 13 days from pneumonia onset to death
 - Coronavirus Disease 2019 (COVID-19).
 https://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-covid-19-final-report.pdf 2-8 weeks
+
+# Hospitalizations
+- http://www.healthdata.org/sites/default/files/files/research_articles/2020/COVID-forecasting-03252020_4.pdf -- gives hospitalizations per death by age group, as well as fraction of hospitalizations that are ICU or invasive ventilation
