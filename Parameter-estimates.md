@@ -44,3 +44,6 @@ https://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-
 
 # Ratio of real cases to confirmed cases
 - https://www.medrxiv.org/content/10.1101/2020.03.14.20036178v1.full.pdf puts it at >10x for China
+
+# Impact of interventions
+- Might be able to get some useful numbers from here: https://www.pnas.org/content/104/18/7582
