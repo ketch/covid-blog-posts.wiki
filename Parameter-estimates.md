@@ -1,7 +1,14 @@
 # R_0
 
+- Table of published values here (goes as high as 7): https://academic.oup.com/jtm/article/27/2/taaa021/5735319
 - https://www.nature.com/articles/s41591-020-0822-7: 1.94
+- https://static.poder360.com.br/2020/03/science-estudo-coronavirus-contagio-documentacao-16-mar-2020.pdf 2.38 (average; higher for symptomatic cases and lower for asymptomatic)
+- https://www.medrxiv.org/content/medrxiv/early/2020/03/23/2020.03.21.20040444.full.pdf 4.4 (cites a range 1.4 to 6.49)
 
+# Infectious period
+
+- https://www.medrxiv.org/content/medrxiv/early/2020/03/23/2020.03.21.20040444.full.pdf: 11.4 d
+- https://static.poder360.com.br/2020/03/science-estudo-coronavirus-contagio-documentacao-16-mar-2020.pdf: 3.48 d
 
 # Doubling time
 
@@ -34,3 +41,6 @@ https://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-
   - Approximately 10 hospital admissions per death
   - 10-15% of hospitalizations become ICU admissions
   - Cites 54% of ICU admissions needing ventilation
+
+# Ratio of real cases to confirmed cases
+- https://www.medrxiv.org/content/10.1101/2020.03.14.20036178v1.full.pdf puts it at >10x for China
