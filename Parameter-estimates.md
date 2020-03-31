@@ -27,6 +27,7 @@
 # Infection fatality rate
 (note that this refers to a percentage of ALL infections, not just symptomatic or confirmed)
 - https://www.nature.com/articles/s41591-020-0822-7: 0.7%
+- https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(20)30243-7/fulltext: 0.66% (0.39-1.33)
 
 # Mean time to death
 - Can be computed from last column of Table 7 of supplementary material of https://www.nature.com/articles/s41591-020-0822-7
