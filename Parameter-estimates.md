@@ -23,6 +23,7 @@
 # Symptomatic case fatality rate
 - https://www.nature.com/articles/s41591-020-0822-7: 1.4%
 - https://wwwnc.cdc.gov/eid/article/26/6/20-0320_article: 0.25 - 3.0%
+- https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(20)30243-7/fulltext 1.48%
 
 # Infection fatality rate
 (note that this refers to a percentage of ALL infections, not just symptomatic or confirmed)
