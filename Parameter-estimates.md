@@ -30,6 +30,10 @@
 - https://www.nature.com/articles/s41591-020-0822-7: 0.7%
 - https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(20)30243-7/fulltext: 0.66% (0.39-1.33)
 
+# IFR by age
+- [Verity paper (China data only)](https://www.medrxiv.org/content/10.1101/2020.03.09.20033357v1.full.pdf) See Table 1.
+- Data from 4 countries: https://www.medrxiv.org/content/10.1101/2020.03.09.20033357v1.full.pdf
+
 # Mean time to death
 - Can be computed from last column of Table 7 of supplementary material of https://www.nature.com/articles/s41591-020-0822-7
 - https://www.worldometers.info/coronavirus/coronavirus-death-rate/#days: gives 8 days or 14 days; says it is shorter for older patients
