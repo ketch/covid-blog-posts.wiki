@@ -10,6 +10,11 @@
 - https://www.medrxiv.org/content/medrxiv/early/2020/03/23/2020.03.21.20040444.full.pdf: 11.4 d
 - https://static.poder360.com.br/2020/03/science-estudo-coronavirus-contagio-documentacao-16-mar-2020.pdf: 3.48 d
 
+# Serial interval
+- https://www.ncbi.nlm.nih.gov/pubmed/32145466: 4-5 days
+- https://www.ijidonline.com/article/S1201-9712(20)30119-3/pdf: 4-5 days
+- https://www.jwatch.org/na51171/2020/03/27/serial-interval-covid-19: 4 days
+
 # Doubling time
 
 - https://www.nature.com/articles/s41591-020-0822-7: 5.2 days
