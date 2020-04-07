@@ -47,6 +47,7 @@
 - https://wwwnc.cdc.gov/eid/article/26/6/20-0320_article 13 days from pneumonia onset to death
 - Coronavirus Disease 2019 (COVID-19).
 https://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-covid-19-final-report.pdf 2-8 weeks
+- https://www.medrxiv.org/content/10.1101/2020.03.09.20033357v1.full.pdf: onset-to-death = 17.8 days; onset-to-recovery 22.6 days (see Figure 2 for distributions)
 
 # Hospitalizations
 - http://www.healthdata.org/sites/default/files/files/research_articles/2020/COVID-forecasting-03252020_4.pdf 
