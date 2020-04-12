@@ -40,6 +40,7 @@
 # IFR by age
 - [Verity paper (China data only)](https://www.medrxiv.org/content/10.1101/2020.03.09.20033357v1.full.pdf) See Table 1.
 - Data from 4 countries: https://www.medrxiv.org/content/10.1101/2020.03.09.20033357v1.full.pdf
+- https://www.ncbi.nlm.nih.gov/pubmed/32214079 Statistics of early US cases; no ICUs or deaths for <19 years.
 
 # Mean time to death
 - Can be computed from last column of Table 7 of supplementary material of https://www.nature.com/articles/s41591-020-0822-7
