@@ -3,3 +3,8 @@
 
 
 Comparison of 3 major sources for daily numbers of cases and deaths: https://ourworldindata.org/covid-sources-comparison
+
+# Excess mortality
+
+- Italy: https://www.istat.it/it/archivio/240401
+- Spain: https://momo.isciii.es/public/momo/dashboard/momo_dashboard.html#nacional
