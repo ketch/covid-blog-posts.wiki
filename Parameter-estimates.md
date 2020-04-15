@@ -62,3 +62,8 @@ https://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-
 
 # Impact of interventions
 - Might be able to get some useful numbers from here: https://www.pnas.org/content/104/18/7582
+
+# Difference between recorded and actual COVID-19 deaths (based on excess mortality)
+- For Spain in late March, ratio is about 1.45x
+- Analysis for Northern Italy here suggests a ratio of 2x or greater: https://towardsdatascience.com/covid-19-excess-mortality-figures-in-italy-d9640f411691
+- NYT analysis of New York data suggests about 1.3x
