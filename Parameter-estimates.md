@@ -67,3 +67,4 @@ https://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-
 - For Spain in late March, ratio is about 1.45x
 - Analysis for Northern Italy here suggests a ratio of 2x or greater: https://towardsdatascience.com/covid-19-excess-mortality-figures-in-italy-d9640f411691
 - NYT analysis of New York data suggests about 1.3x: https://www.nytimes.com/interactive/2020/04/10/upshot/coronavirus-deaths-new-york-city.html
+- Economist article analyzing several data sets: https://www.economist.com/graphic-detail/2020/04/16/tracking-covid-19-excess-deaths-across-countries
