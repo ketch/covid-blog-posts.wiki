@@ -1,5 +1,6 @@
 # On the current outbreak
 
+- [Extracting the effective contact rate of COVID-19 pandemic](https://arxiv.org/pdf/2004.07750.pdf) -- uses a SEIR model with time-dependent contact rate.
 - [Estimation of the Time-Varying Reproduction Number of COVID-19 Outbreak in China
 ](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3539694) -- statistical estimates of R_0 in presence of mitigation *Feb. 19*
 - [Characteristics of coronavirus epidemic in mainland China estimated with the use of official data available after February 12, 2020](https://www.researchgate.net/profile/Igor_Nesteruk/publication/339711778_Characteristics_of_coronavirus_epidemic_in_mainland_China_estimated_with_the_use_of_official_data_available_after_February_12_2020/links/5e609ea8299bf1bdb8543cc7/Characteristics-of-coronavirus-epidemic-in-mainland-China-estimated-with-the-use-of-official-data-available-after-February-12-2020.pdf)
