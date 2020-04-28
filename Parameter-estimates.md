@@ -38,6 +38,7 @@
 - https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(20)30243-7/fulltext: 0.66% (0.39-1.33)
 - https://news.berkeley.edu/2020/04/24/study-challenges-reports-of-low-fatality-rate-for-covid-19/ Mentions several studies, ranging from 0.1% to 1%
 - https://www.medrxiv.org/content/10.1101/2020.04.18.20070912v1.full.pdf: 1.29%
+- https://www.cebm.net/covid-19/global-covid-19-case-fatality-rates/: 0.1-0.4%
 
 # IFR by age
 - [Verity paper (China data only)](https://www.medrxiv.org/content/10.1101/2020.03.09.20033357v1.full.pdf) See Table 1.
