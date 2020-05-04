@@ -1,6 +1,7 @@
 # Do NPIs reduce overall mortality, and by how much?
 - https://www.pnas.org/content/pnas/104/18/7582.full.pdf “but no single intervention showed an association with improved aggregate outcomes for the 1918 phase of the pandemic.”
-- https://www.pnas.org/content/pnas/104/18/7588.full.pdf 10-30% reduction
+- [The effect of public health measures on the 1918
+influenza pandemic in U.S. cities](https://www.pnas.org/content/pnas/104/18/7588.full.pdf) 10-30% reduction
 - https://jamanetwork.com/journals/jama/articlepdf/208354/joc70085_644_654.pdf "The cities that implemented nonpharmaceutical interventions earlier had lower total mortality (Spearman r=0.37, P=.008). There was a statistically significant association between increased duration of nonpharmaceutical interventions and a reduced total mortality burden (Spear- man r=−0.39, P=.005)."
 
 # On the current outbreak
