@@ -77,3 +77,6 @@ https://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-
 - https://www.nytimes.com/interactive/2020/04/28/us/coronavirus-death-toll-total.html In many US states, real deaths are about double.  NYC seems to have an almost-accurate count, though.
 
 # Level of immunity
+
+# Odds ratios for comorbidities
+- [Prevalence of comorbidities in the novel Wuhan coronavirus (COVID-19) infection: a systematic review and meta-analysis](https://www.sciencedirect.com/science/article/pii/S1201971220301363?via%3Dihub):  hypertension (odds ratio 2.36 (95% confidence interval 1.46 to 3.83)), respiratory disease (2.46 (1.76 to 3.44)), and cardiovascular disease (3.42 (1.88 to 6.22).  But these are not controlled for age, so it's not clear whether these conditions represent an independent risk modifier.
