@@ -9,7 +9,9 @@ influenza pandemic in U.S. cities](https://www.pnas.org/content/pnas/104/18/7588
 
 - [Quantifying the effect of quarantine control
 in Covid-19 infectious spread using machine
-learning](https://www.medrxiv.org/content/10.1101/2020.04.03.20052084v1.full.pdf) Another ridiculously optimistic work.
+learning](https://www.medrxiv.org/content/10.1101/2020.04.03.20052084v1.full.pdf) Another ridiculously optimistic work: "In the case of the US, our model captures
+well the current infected curve growth and predicts a halting of infection spread by 20
+April 2020."
 - [Extracting the effective contact rate of COVID-19 pandemic](https://arxiv.org/pdf/2004.07750.pdf) -- uses a SEIR model with time-dependent contact rate.
 - [Estimation of the Time-Varying Reproduction Number of COVID-19 Outbreak in China
 ](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3539694) -- statistical estimates of R_0 in presence of mitigation *Feb. 19*
