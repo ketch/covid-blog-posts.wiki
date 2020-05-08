@@ -65,6 +65,7 @@ https://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-
 # Ratio of real cases to confirmed cases
 - https://www.medrxiv.org/content/10.1101/2020.03.14.20036178v1.full.pdf puts it at >10x for China
 - https://www.folkhalsomyndigheten.se/contentassets/7bd5627f82a84590bc2992784234b88b/forekomsten-covid-19-region-stockholm-26-mars3-april-2020.pdf: Stockholm - 2.8% of population tested positive at end of March.
+- [COVID-19 Antibody Seroprevalence in Santa Clara County, California](https://www.medrxiv.org/content/10.1101/2020.04.14.20062463v1.full.pdf): 50-85x
 
 # Impact of interventions
 - Might be able to get some useful numbers from here: https://www.pnas.org/content/104/18/7582
