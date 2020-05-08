@@ -70,12 +70,16 @@ https://www.who.int/docs/default-source/coronaviruse/who-china-joint-mission-on-
 - Might be able to get some useful numbers from here: https://www.pnas.org/content/104/18/7582
 
 # Difference between recorded and actual COVID-19 deaths (based on excess mortality)
+- [Total COVID-19 Mortality in Italy: Excess Mortality and Age Dependence through Time-Series Analysis](https://www.medrxiv.org/content/10.1101/2020.04.15.20067074v2)  Finds >2x for Italy
+- [COVID-19 in Italy: an Analysis of Death Registry Data](https://drive.google.com/file/d/1P1ob4Ug6WlZ3OnaJBebtVQsirWrb8IL-/view): suggests a factor of two in Italy
 - For Spain in late March, ratio is about 1.45x
 - Analysis for Northern Italy here suggests a ratio of 2x or greater: https://towardsdatascience.com/covid-19-excess-mortality-figures-in-italy-d9640f411691
 - NYT analysis of New York data suggests about 1.3x: https://www.nytimes.com/interactive/2020/04/10/upshot/coronavirus-deaths-new-york-city.html
 - Economist article analyzing several data sets: https://www.economist.com/graphic-detail/2020/04/16/tracking-covid-19-excess-deaths-across-countries
 - https://www.nytimes.com/interactive/2020/04/28/us/coronavirus-death-toll-total.html In many US states, real deaths are about double.  NYC seems to have an almost-accurate count, though.
 - https://www.nytimes.com/interactive/2020/04/21/world/coronavirus-missing-deaths.html (continues to be updated)
+- https://www.ft.com/content/a26fbf7e-48f8-11ea-aeb3-955839e06441
+- https://www.economist.com/europe/2020/05/09/many-covid-deaths-in-care-homes-are-unrecorded (ratios for some European countries, through April)
 
 # Level of immunity
 
